@@ -9,9 +9,9 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/foundation"
-	"github.com/zandercodes/gowinrt/windows/storage/streams"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/foundation"
+	"github.com/superkeyor/gowinrt/windows/storage/streams"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const SignatureGattReadRequest string = "rc(Windows.Devices.Bluetooth.GenericAttributeProfile.GattReadRequest;{f1dd6535-6acd-42a6-a4bb-d789dae0043e})"

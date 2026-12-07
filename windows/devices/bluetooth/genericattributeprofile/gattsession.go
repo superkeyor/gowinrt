@@ -9,9 +9,9 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/devices/bluetooth"
-	"github.com/zandercodes/gowinrt/windows/foundation"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/devices/bluetooth"
+	"github.com/superkeyor/gowinrt/windows/foundation"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const SignatureGattSession string = "rc(Windows.Devices.Bluetooth.GenericAttributeProfile.GattSession;{d23b5143-e04e-4c24-999c-9c256f9856b1})"

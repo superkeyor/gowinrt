@@ -9,8 +9,8 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/foundation"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/foundation"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDIInputStream string = "905a0fe2-bc53-11df-8c49-001e4fc686da"

@@ -8,7 +8,7 @@ package control
 import (
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const SignatureMediaPropertiesChangedEventArgs string = "rc(Windows.Media.Control.MediaPropertiesChangedEventArgs;{7d3741cb-adf0-5cef-91ba-cfabcdd77678})"

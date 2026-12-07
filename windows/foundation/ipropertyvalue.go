@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDIPropertyValue string = "4bd682dd-7554-40e9-9a9b-82654ede7e62"

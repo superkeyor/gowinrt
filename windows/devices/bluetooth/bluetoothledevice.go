@@ -9,8 +9,8 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/foundation"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/foundation"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const SignatureBluetoothLEDevice string = "rc(Windows.Devices.Bluetooth.BluetoothLEDevice;{b5ee2f7b-4ad8-4642-ac48-80a0b500e887})"

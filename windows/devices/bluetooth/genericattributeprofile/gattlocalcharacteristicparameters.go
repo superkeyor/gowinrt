@@ -9,9 +9,9 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/foundation/collections"
-	"github.com/zandercodes/gowinrt/windows/storage/streams"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/foundation/collections"
+	"github.com/superkeyor/gowinrt/windows/storage/streams"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const SignatureGattLocalCharacteristicParameters string = "rc(Windows.Devices.Bluetooth.GenericAttributeProfile.GattLocalCharacteristicParameters;{faf73db4-4cff-44c7-8445-040e6ead0063})"

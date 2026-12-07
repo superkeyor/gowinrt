@@ -7,7 +7,7 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 // Syscall callbacks are limited in number per process and never freed.

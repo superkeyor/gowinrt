@@ -3,8 +3,8 @@ package mapgo
 import (
 	"strings"
 
-	"github.com/zandercodes/gowinrt/internal/ir"
-	"github.com/zandercodes/gowinrt/internal/resolve"
+	"github.com/superkeyor/gowinrt/internal/ir"
+	"github.com/superkeyor/gowinrt/internal/resolve"
 )
 
 // GoImportPath converts an ir.Import to a Go import path string.
@@ -12,7 +12,7 @@ func GoImportPath(imp *ir.Import) string {
 	if !strings.Contains(imp.Namespace, ".") && imp.Namespace != "Windows" {
 		return imp.Namespace
 	}
-	return "github.com/zandercodes/gowinrt/" + resolve.TypeToFolder(imp.Namespace)
+	return "github.com/superkeyor/gowinrt/" + resolve.TypeToFolder(imp.Namespace)
 }
 
 // ComputeImports resolves all required Go import paths for a Data block.

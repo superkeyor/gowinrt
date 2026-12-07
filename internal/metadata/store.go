@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	winmd "github.com/microsoft/go-winmd/winmd"
-	"github.com/zandercodes/gowinrt/internal/logger"
+	"github.com/superkeyor/gowinrt/internal/logger"
 )
 
 // ClassNotFoundError is returned when a class is not found.

@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDIAsyncOperationWithProgress string = "b5d036d7-e297-498f-ba60-0289e76e23dd"

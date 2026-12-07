@@ -10,8 +10,8 @@ import (
 
 	"golang.org/x/tools/imports"
 
-	"github.com/zandercodes/gowinrt/internal/ir"
-	"github.com/zandercodes/gowinrt/internal/mapgo"
+	"github.com/superkeyor/gowinrt/internal/ir"
+	"github.com/superkeyor/gowinrt/internal/mapgo"
 )
 
 // Emitter writes generated Go source files to disk.

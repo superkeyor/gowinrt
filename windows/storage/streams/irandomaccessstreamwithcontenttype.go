@@ -8,8 +8,8 @@ package streams
 import (
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/windows/foundation"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/windows/foundation"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDIRandomAccessStreamWithContentType string = "cc254827-4b3d-438f-9232-10c76bc7e038"

@@ -13,7 +13,7 @@
 package main
 
 import (
-	"github.com/zandercodes/gowinrt/internal/cli"
+	"github.com/superkeyor/gowinrt/internal/cli"
 )
 
 func main() {

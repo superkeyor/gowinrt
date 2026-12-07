@@ -1,5 +1,9 @@
 # gowinrt
 
+> **Fork maintained for [peek](https://github.com/superkeyor/peek) — required, do not delete.**
+> peek imports `github.com/superkeyor/gowinrt` for Windows OCR and builds its generator from this repo.
+> Differences from upstream [zandercodes/gowinrt](https://github.com/zandercodes/gowinrt) v1.1.0: the module path is `github.com/superkeyor/gowinrt`, and the embedded `.winmd` files are real files (upstream stores them as Git LFS pointers, which the Go proxy does not resolve, so the generator fails with "unrecognized PE machine"). No other code changes.
+
 A Go code generator for [Windows Runtime (WinRT)](https://learn.microsoft.com/en-us/uwp/winrt-cref/winrt-type-system) APIs. Generate type-safe Go bindings from WinRT metadata (`.winmd`) files and call Windows APIs directly from Go — no CGo required.
 
 > **Built on [`go-winmd`](https://github.com/microsoft/go-winmd)** — Microsoft's official Go library for reading ECMA-335 / WinRT metadata.
@@ -18,7 +22,7 @@ A Go code generator for [Windows Runtime (WinRT)](https://learn.microsoft.com/en
 ## Installation
 
 ```bash
-go install github.com/zandercodes/gowinrt/cmd/gowinrt@latest
+go install github.com/superkeyor/gowinrt/cmd/gowinrt@latest
 ```
 
 ## Quick Start
@@ -120,7 +124,7 @@ windows/              Generated WinRT bindings
 Generic WinRT types (e.g. `IAsyncOperation<T>`) don't have a fixed GUID — it must be computed at runtime from the base GUID and the type arguments' signatures. The `winrt` package implements this per the [WinRT type system spec](https://docs.microsoft.com/en-us/uwp/winrt-cref/winrt-type-system#guid-generation-for-parameterized-types):
 
 ```go
-import "github.com/zandercodes/gowinrt/winrt"
+import "github.com/superkeyor/gowinrt/winrt"
 
 // TypedEventHandler<Watcher, ReceivedEventArgs>
 guid := winrt.ParameterizedInstanceGUID(
@@ -167,7 +171,7 @@ import (
     "syscall"
     "unsafe"
 
-    "github.com/zandercodes/gowinrt/winrt"
+    "github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDIClosable string = "30d5a829-7fa4-4026-83bb-d75bae4ea99c"

@@ -10,9 +10,9 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/internal/delegate"
-	"github.com/zandercodes/gowinrt/internal/kernel32"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/internal/delegate"
+	"github.com/superkeyor/gowinrt/internal/kernel32"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDAsyncOperationWithProgressCompletedHandler string = "e85df41d-6aa7-46e3-a8e2-f009d840c627"

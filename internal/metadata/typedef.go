@@ -5,7 +5,7 @@ import (
 	"strconv"
 
 	winmd "github.com/microsoft/go-winmd/winmd"
-	"github.com/zandercodes/gowinrt/internal/logger"
+	"github.com/superkeyor/gowinrt/internal/logger"
 )
 
 // TypeDef is a helper struct that wraps winmd.TypeDef and stores the original context

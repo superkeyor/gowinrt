@@ -6,7 +6,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/zandercodes/gowinrt/windows/storage/streams"
+	"github.com/superkeyor/gowinrt/windows/storage/streams"
 )
 
 func TestBuffer_CreateAndCapacity(t *testing.T) {

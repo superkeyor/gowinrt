@@ -6,11 +6,11 @@ import (
 
 	"github.com/rs/zerolog"
 
-	"github.com/zandercodes/gowinrt/internal/emit"
-	"github.com/zandercodes/gowinrt/internal/gen"
-	"github.com/zandercodes/gowinrt/internal/logger"
-	"github.com/zandercodes/gowinrt/internal/metadata"
-	"github.com/zandercodes/gowinrt/internal/resolve"
+	"github.com/superkeyor/gowinrt/internal/emit"
+	"github.com/superkeyor/gowinrt/internal/gen"
+	"github.com/superkeyor/gowinrt/internal/logger"
+	"github.com/superkeyor/gowinrt/internal/metadata"
+	"github.com/superkeyor/gowinrt/internal/resolve"
 )
 
 // helper runs the full pipeline: metadata → resolve → gen → emit (render to string).

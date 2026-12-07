@@ -6,8 +6,8 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/zandercodes/gowinrt/internal/ir"
-	"github.com/zandercodes/gowinrt/internal/resolve"
+	"github.com/superkeyor/gowinrt/internal/ir"
+	"github.com/superkeyor/gowinrt/internal/resolve"
 )
 
 // ---------- templates ----------

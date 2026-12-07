@@ -10,9 +10,9 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/zandercodes/gowinrt/internal/delegate"
-	"github.com/zandercodes/gowinrt/internal/kernel32"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/internal/delegate"
+	"github.com/superkeyor/gowinrt/internal/kernel32"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const GUIDTypedEventHandler string = "9de1c534-6ae1-11e0-84e1-18a905bcc53f"

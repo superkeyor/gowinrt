@@ -7,10 +7,10 @@ import (
 
 	winmd "github.com/microsoft/go-winmd/winmd"
 
-	"github.com/zandercodes/gowinrt/internal/ir"
-	"github.com/zandercodes/gowinrt/internal/logger"
-	"github.com/zandercodes/gowinrt/internal/metadata"
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/internal/ir"
+	"github.com/superkeyor/gowinrt/internal/logger"
+	"github.com/superkeyor/gowinrt/internal/metadata"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const invokeMethodName = "Invoke"

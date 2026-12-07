@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/zandercodes/gowinrt/winrt"
+	"github.com/superkeyor/gowinrt/winrt"
 )
 
 const (

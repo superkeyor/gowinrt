@@ -1,4 +1,4 @@
-module github.com/zandercodes/gowinrt
+module github.com/superkeyor/gowinrt
 
 go 1.26.1
 

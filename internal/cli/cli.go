@@ -18,11 +18,11 @@ import (
 
 	"github.com/rs/zerolog"
 	"github.com/spf13/cobra"
-	"github.com/zandercodes/gowinrt/internal/emit"
-	"github.com/zandercodes/gowinrt/internal/gen"
-	"github.com/zandercodes/gowinrt/internal/logger"
-	"github.com/zandercodes/gowinrt/internal/metadata"
-	"github.com/zandercodes/gowinrt/internal/resolve"
+	"github.com/superkeyor/gowinrt/internal/emit"
+	"github.com/superkeyor/gowinrt/internal/gen"
+	"github.com/superkeyor/gowinrt/internal/logger"
+	"github.com/superkeyor/gowinrt/internal/metadata"
+	"github.com/superkeyor/gowinrt/internal/resolve"
 )
 
 var cliDescShort = "gowinrt is a tool to generate Go bindings for Windows Runtime APIs."
